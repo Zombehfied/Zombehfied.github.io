@@ -144,8 +144,11 @@ footer a {
 @media (max-width: 600px) {
 
     nav {
-        justify-content: center;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        text-align: center;
         gap: 15px;
+        padding: 20px 10px;
     }
 
     h1 {
