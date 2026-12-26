@@ -80,7 +80,8 @@ section {
 }
 
 .card {
-    display: block;
+    display: flex;
+    flex-direction: column;
     padding: 25px;
     background-color: var(--background);
     border: 1px solid var(--accent);
@@ -118,6 +119,8 @@ section {
 
 .card span {
     color: var(--accent);
+    margin-top: auto;
+    padding-top: 10px;
 }
 
 .card:hover,
