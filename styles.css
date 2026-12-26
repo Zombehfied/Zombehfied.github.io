@@ -50,7 +50,7 @@ a:hover {
 
 .hero h2 {
     color: var(--purple);
-    text-shadow: 0 0 8 var(--purple);
+    text-shadow: 0 0 8px var(--purple);
 }
 
 .hero p {
