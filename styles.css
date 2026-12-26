@@ -29,6 +29,7 @@ h1 span {
 
 nav {
     display: flex;
+    flex-wrap: wrap;
     justify-content: flex-end;
     gap: 25px;
     padding: 25px;
