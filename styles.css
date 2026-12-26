@@ -72,6 +72,62 @@ section {
     text-shadow: 0 0 10px var(--pink);
 }
 
+. portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    display: block;
+    padding: 25px;
+    background-color: var(--background);
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+    color: var(--text);
+    transition: 0.3s ease;
+}
+
+.projects {
+    --accent: var(--cyan);
+}
+
+.experience {
+    --accent: var(--pink);
+}
+
+.education {
+    --accent: var(--purple);
+}
+
+.skills {
+    --accent: var(--cyan);
+}
+
+.card h3 {
+    color: var(--accent);
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.card p {
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.card span {
+    color: var(--accent);
+}
+
+.card:hover,
+.card:focus-visible {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px var(--accent);
+    color: var(--text);
+    text-shadow: none;
+}
+
 footer {
     padding: 25px;
     text-align: center;
@@ -98,5 +154,9 @@ footer a {
 
     section {
         padding-bottom: 30px 5%;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
     }
 }
